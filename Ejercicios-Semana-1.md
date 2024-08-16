@@ -1,5 +1,4 @@
 ## **Ejercicios Semana 1**
-![SkeletonMemeGIF](https://github.com/user-attachments/assets/316384d7-5557-4521-9726-b50f1b3eb6ec)
 
 
  **-Diagrama de flujo ejemplo 2.5✅**
@@ -17,4 +16,8 @@
  **-Diagrama de flujo ejemplo cubo🎲**
 
 ![image](https://github.com/user-attachments/assets/5f51310c-9af7-42f9-a4eb-cac35f8fb368)
+
+![Uploading SaulGoodmanBetterCallSaulGIF.gif…]()
+![SaulGoodmanBetterCallSaulGIF (2)](https://github.com/user-attachments/assets/cdbfbfe3-f03a-4bc9-bbda-fe48f6c4bc4c)
+
 
