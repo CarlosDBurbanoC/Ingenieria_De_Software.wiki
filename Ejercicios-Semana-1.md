@@ -1,4 +1,6 @@
-## **Ejercicios Semana 1**
+## **Ejercicios Semana 1
+![SkeletonMemeGIF](https://github.com/user-attachments/assets/316384d7-5557-4521-9726-b50f1b3eb6ec)
+**
 
  **-Diagrama de flujo ejemplo 2.5✅**
 
