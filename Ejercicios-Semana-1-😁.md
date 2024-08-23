@@ -1,5 +1,7 @@
-# Ejercicios Semana 1🎇
+<div align= "center">
 
+# Ejercicios Semana 1🎇
+</div>
 
 ### -Diagrama de flujo ejemplo 2.5✅
 
