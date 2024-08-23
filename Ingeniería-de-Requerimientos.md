@@ -1,2 +1,9 @@
-### **Ingeniería de Requerimientos**
-![image](https://github.com/user-attachments/assets/1e2cc17a-de49-4b32-ac4e-e6cc71788269)
+<div align= "center"> 
+
+# **Ingeniería de Requerimientos**
+
+
+![SoftwareSoftwareDevelopmentGIF](https://github.com/user-attachments/assets/4f843441-2fda-4560-aed3-3ceeed132aae)
+
+
+
