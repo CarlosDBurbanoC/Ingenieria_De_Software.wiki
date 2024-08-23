@@ -1,4 +1,4 @@
-## **Ejercicios Semana 2**
+## **Ejercicios Semana 2 🐲**
 
 
  **-Diagrama de flujo ejemplo 2.10✅**
