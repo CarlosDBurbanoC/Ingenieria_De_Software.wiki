@@ -1,4 +1,5 @@
-<
+<div align= "center">
+
 # Caso Fandroid- Requisitos Funcionales y no Funcionales ✅💹
 
 
